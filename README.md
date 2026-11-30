@@ -1,4 +1,4 @@
-# Employee Attrition Predictor with Segments
+# Employee Attrition Predicton and Segmention
 
 ### Overview
 
